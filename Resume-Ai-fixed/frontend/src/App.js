@@ -7,6 +7,8 @@ import JobSeekerDashboard from '@/pages/JobSeekerDashboard';
 import EmployerDashboard from '@/pages/EmployerDashboard';
 import JobListings from '@/pages/JobListings';
 import JobDetail from '@/pages/JobDetail';
+import JobMatchDetail from '@/pages/JobMatchDetail';
+
 import { Toaster } from '@/components/ui/sonner';
 import { authAPI } from '@/lib/api';
 

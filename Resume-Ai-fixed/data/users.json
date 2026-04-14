@@ -102,5 +102,13 @@
     "password": "$argon2id$v=19$m=65536,t=3,p=4$hpASYuz9f+89B2AM4bx3Lg$RddvBSK9c6W82TYhV4UJ1utJ8Q1yDdDBz279BA9N7Tc",
     "id": "e33d31f5-aede-4059-9cf7-8d1dacf8c374",
     "created_at": "2026-04-13T09:41:52.808318"
+  },
+  "f464ac77-d3c1-4635-98fc-986eefc1700f": {
+    "email": "dishar0@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$NcYY4zznHCNkDIGwNua8Nw$jklkcorcdP6mhfPDgDHkh2mtkBHFw8mYBIOs1QTeMyI",
+    "id": "f464ac77-d3c1-4635-98fc-986eefc1700f",
+    "created_at": "2026-04-14T15:11:34.773458"
   }
 }

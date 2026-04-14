@@ -1,0 +1,1 @@
+# Run Project Steps&#10;&#10;- [ ] 1. cd Resume-Ai-fixed &amp;&amp; chmod +x install.sh start-app.sh run.sh&#10;- [ ] 2. ./install.sh (install Python venv + deps, yarn frontend)&#10;- [ ] 3. ./start-app.sh (start backend:8000, frontend:3000, open browser)
