@@ -1,0 +1,219 @@
+{
+  "job-001": {
+    "id": "job-001",
+    "title": "Frontend Developer",
+    "company": "TechCorp",
+    "location": "Remote",
+    "job_type": "Full-time",
+    "description": "Build modern web applications using React and JavaScript. Work with REST APIs and collaborate with backend teams.",
+    "requirements": [
+      "react",
+      "javascript",
+      "html",
+      "css",
+      "typescript",
+      "git"
+    ],
+    "salary_range": "$70,000 - $100,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-002": {
+    "id": "job-002",
+    "title": "Backend Developer",
+    "company": "DataSoft",
+    "location": "New York, NY",
+    "job_type": "Full-time",
+    "description": "Develop scalable APIs and services using Python and FastAPI. Experience with databases and cloud platforms preferred.",
+    "requirements": [
+      "python",
+      "fastapi",
+      "sql",
+      "postgresql",
+      "docker",
+      "api",
+      "rest"
+    ],
+    "salary_range": "$80,000 - $120,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-003": {
+    "id": "job-003",
+    "title": "Full Stack Developer",
+    "company": "StartupXYZ",
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "description": "End-to-end development of web products using React and Node.js. Ownership of features from design to deployment.",
+    "requirements": [
+      "react",
+      "nodejs",
+      "javascript",
+      "mongodb",
+      "git",
+      "html",
+      "css"
+    ],
+    "salary_range": "$90,000 - $130,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-004": {
+    "id": "job-004",
+    "title": "Data Scientist",
+    "company": "AI Labs",
+    "location": "Remote",
+    "job_type": "Full-time",
+    "description": "Apply machine learning and statistical modeling to solve real-world problems. Work with large datasets using Python.",
+    "requirements": [
+      "python",
+      "machine learning",
+      "pandas",
+      "numpy",
+      "sql",
+      "tensorflow",
+      "data analysis"
+    ],
+    "salary_range": "$95,000 - $140,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-005": {
+    "id": "job-005",
+    "title": "DevOps Engineer",
+    "company": "CloudBase",
+    "location": "Austin, TX",
+    "job_type": "Full-time",
+    "description": "Manage cloud infrastructure, CI/CD pipelines, and deployments. Strong experience with AWS and Docker required.",
+    "requirements": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "linux",
+      "python",
+      "ci/cd",
+      "terraform"
+    ],
+    "salary_range": "$85,000 - $125,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-006": {
+    "id": "job-006",
+    "title": "UI/UX Designer",
+    "company": "DesignHub",
+    "location": "Remote",
+    "job_type": "Contract",
+    "description": "Design intuitive user interfaces and experiences. Proficiency in Figma and understanding of frontend development.",
+    "requirements": [
+      "figma",
+      "ui",
+      "ux",
+      "css",
+      "html",
+      "wireframing",
+      "prototyping"
+    ],
+    "salary_range": "$60,000 - $90,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-007": {
+    "id": "job-007",
+    "title": "Mobile Developer (React Native)",
+    "company": "AppWorks",
+    "location": "Remote",
+    "job_type": "Full-time",
+    "description": "Build cross-platform mobile apps using React Native. Experience with iOS and Android deployment pipelines.",
+    "requirements": [
+      "react native",
+      "javascript",
+      "react",
+      "mobile",
+      "ios",
+      "android",
+      "api"
+    ],
+    "salary_range": "$75,000 - $110,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-008": {
+    "id": "job-008",
+    "title": "Machine Learning Engineer",
+    "company": "NeuralTech",
+    "location": "Boston, MA",
+    "job_type": "Full-time",
+    "description": "Design and deploy machine learning models at scale. Strong Python and deep learning background required.",
+    "requirements": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "tensorflow",
+      "numpy",
+      "pandas",
+      "docker"
+    ],
+    "salary_range": "$110,000 - $160,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-009": {
+    "id": "job-009",
+    "title": "Java Backend Engineer",
+    "company": "FinServe",
+    "location": "Chicago, IL",
+    "job_type": "Full-time",
+    "description": "Build enterprise-grade backend systems using Java and Spring Boot. Work with microservices and REST APIs.",
+    "requirements": [
+      "java",
+      "spring boot",
+      "sql",
+      "microservices",
+      "rest",
+      "api",
+      "git",
+      "docker"
+    ],
+    "salary_range": "$85,000 - $125,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "job-010": {
+    "id": "job-010",
+    "title": "Cybersecurity Analyst",
+    "company": "SecureNet",
+    "location": "Washington, DC",
+    "job_type": "Full-time",
+    "description": "Monitor and protect systems from cyber threats. Experience with penetration testing and security audits.",
+    "requirements": [
+      "security",
+      "linux",
+      "networking",
+      "python",
+      "penetration testing",
+      "firewall",
+      "sql"
+    ],
+    "salary_range": "$80,000 - $120,000",
+    "employer_id": "system",
+    "created_at": "2026-01-01T00:00:00"
+  },
+  "40e7cafb-1894-43b7-a88f-b3fead35d379": {
+    "title": "Senior Software Engineer",
+    "company": "Test Company Inc",
+    "location": "San Francisco, CA",
+    "job_type": "Full-time",
+    "description": "We are looking for a senior software engineer with experience in Python and React.",
+    "requirements": [
+      "5+ years of Python experience",
+      "3+ years of React experience",
+      "Bachelor's degree in Computer Science"
+    ],
+    "salary_range": "$120,000 - $160,000",
+    "id": "40e7cafb-1894-43b7-a88f-b3fead35d379",
+    "employer_id": "d0df4692-b376-4cb2-b79a-76327a15a714",
+    "created_at": "2026-04-09T14:31:52.340007"
+  }
+}

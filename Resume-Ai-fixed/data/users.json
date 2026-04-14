@@ -1,0 +1,106 @@
+{
+  "4d98ba0b-ee1e-4da7-80a0-5f20c1533eab": {
+    "email": "muhammadshadav66@gmail.com",
+    "name": "shadav",
+    "role": "employer",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$nlPqHYPwfq91Tmkt5dx7Dw$1tZHSmF7ok9eUJypauCrIjMhFAdItVgxxfPBZ8Nn+fo",
+    "id": "4d98ba0b-ee1e-4da7-80a0-5f20c1533eab",
+    "created_at": "2026-03-31T18:27:57.622005"
+  },
+  "afea1fc5-a4e5-41e3-a1c2-578de0448c1c": {
+    "email": "john@gmail.com",
+    "name": "John",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$8v7fOwfgPMe41xpDKMVY6w$AaIFtrpcTbJF7LvyLJF92FHgDmu6jrGRGwYzyT9Q7lY",
+    "id": "afea1fc5-a4e5-41e3-a1c2-578de0448c1c",
+    "created_at": "2026-04-09T10:27:10.503254"
+  },
+  "0dfe06b5-a9ca-4098-9f8a-107080b250ac": {
+    "email": "jobseeker1775745112@test.com",
+    "name": "Job Seeker 1775745112",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$cG6tFcKYc27t3Ruj1JrTWg$WUAnXq8FLFCdZES9fyRDDRrYhsoSxNi7Fa2/LBtep2k",
+    "id": "0dfe06b5-a9ca-4098-9f8a-107080b250ac",
+    "created_at": "2026-04-09T14:31:52.246644"
+  },
+  "d0df4692-b376-4cb2-b79a-76327a15a714": {
+    "email": "employer1775745112@test.com",
+    "name": "Employer 1775745112",
+    "role": "employer",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$V+rdmxPCeI+RMkYIAYBw7g$829V1xZyBZI8RQ0EKiWfey/SxYZyAFulqwPVN3gyHaU",
+    "id": "d0df4692-b376-4cb2-b79a-76327a15a714",
+    "created_at": "2026-04-09T14:31:52.282680"
+  },
+  "409f53bb-d39c-45de-8969-8604b67f2dd3": {
+    "email": "disha@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$bK21ljJGqFXqfU+p9V4rRQ$MSuHUu9b3pr5LkuDwKA+gdfMXiePPqBv/PeUtoID0qA",
+    "id": "409f53bb-d39c-45de-8969-8604b67f2dd3",
+    "created_at": "2026-04-09T14:33:40.104735"
+  },
+  "fa6034d6-304d-4f84-b610-a1b12d2343cf": {
+    "email": "disha123@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$SkkJodT6/98bY+y91xrD2A$I07XIbOwQpzG314JcWAzsDuwXznbB9Q4dwZEaGXZBkA",
+    "id": "fa6034d6-304d-4f84-b610-a1b12d2343cf",
+    "created_at": "2026-04-09T14:47:14.150815"
+  },
+  "d2bcbeb3-f2b4-4ece-92a2-6e54e02b67ad": {
+    "email": "disharaghav0@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$hJASAqB0bq0VYizlfO+d8w$Z2b0By1DlwKSAY0I+ILiFfTYjcTUSIPe6RXOcso+4EE",
+    "id": "d2bcbeb3-f2b4-4ece-92a2-6e54e02b67ad",
+    "created_at": "2026-04-10T05:26:32.973336"
+  },
+  "627adb75-b07c-49c9-a5de-7341a2f42db2": {
+    "email": "disharmony@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$rnVOKQXAmHNOyVkLQWgN4Q$a0jxusKeOSCSc5YEhhkTrIRSxRHWNPwlNBm1Uwr7bMk",
+    "id": "627adb75-b07c-49c9-a5de-7341a2f42db2",
+    "created_at": "2026-04-10T05:33:37.231861"
+  },
+  "59d8a9b0-9b7e-41b0-8057-11fcec1aa572": {
+    "email": "rakesh@gmail.com",
+    "name": "rakesh",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$v3dO6f2f817L2fsfI2TM2Q$mGhjtYaTEDqkSe/o2wGiDNn/WSxU1mH5gbM2vyMcHlU",
+    "id": "59d8a9b0-9b7e-41b0-8057-11fcec1aa572",
+    "created_at": "2026-04-10T13:22:29.638135"
+  },
+  "32858a4f-3f73-49bb-837d-83d91827ca74": {
+    "email": "parv@gmail.com",
+    "name": "parv",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$LeV8L4XwXquVsrZWilFKCQ$52X5jT71SA8aaRgiU94XaUS2hvuhXQOlz4ebQCRrlB8",
+    "id": "32858a4f-3f73-49bb-837d-83d91827ca74",
+    "created_at": "2026-04-10T18:00:16.803891"
+  },
+  "c9bb974d-0cb5-4a76-a5b1-06f715a98a70": {
+    "email": "dishar@gmail.com",
+    "name": "disha",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$tlaqNebcWytlrBXifG9N6Q$Tm62jLr7EN6xJ3StEBSJYpFnoc0Fb1XA2GOm25mvxX4",
+    "id": "c9bb974d-0cb5-4a76-a5b1-06f715a98a70",
+    "created_at": "2026-04-13T04:40:50.587498"
+  },
+  "3f349dea-584a-49c9-a378-6c54fcc39683": {
+    "email": "priyanshi33@gmail.com",
+    "name": "priyanshi ",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$zpmzFgKgdO49RwihVIqxFg$053OGfGy5oIhdJPED7aQThQaJHSMmDvByn9XmfTuduw",
+    "id": "3f349dea-584a-49c9-a378-6c54fcc39683",
+    "created_at": "2026-04-13T09:37:18.532272"
+  },
+  "e33d31f5-aede-4059-9cf7-8d1dacf8c374": {
+    "email": "priyanshi55@gmail.com",
+    "name": "priyanshishr",
+    "role": "job_seeker",
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$hpASYuz9f+89B2AM4bx3Lg$RddvBSK9c6W82TYhV4UJ1utJ8Q1yDdDBz279BA9N7Tc",
+    "id": "e33d31f5-aede-4059-9cf7-8d1dacf8c374",
+    "created_at": "2026-04-13T09:41:52.808318"
+  }
+}
